@@ -1,79 +1,203 @@
-# dot Language | Minimalist General-Purpose Programming Language
-> لغة برمجة حديثة، بسيطة، وعامة لتطوير الواجهات، المواقع، والألعاب بأقل كود ممكن.
+# Dot — A Modern Programming Language
+
+<p align="center">
+  <strong>A small language with room to build.</strong><br/>
+  Write scripts, create desktop interfaces, build games, and explore numerical computing with Dot.
+</p>
+
+<p align="center">
+  <a href="https://github.com/zg22x/DOT"><img src="https://img.shields.io/badge/project-Dot-161b22?style=for-the-badge" alt="Dot project"/></a>
+  <a href="https://github.com/zg22x/DOT/stargazers"><img src="https://img.shields.io/github/stars/zg22x/DOT?style=for-the-badge&color=e3b341" alt="GitHub stars"/></a>
+  <a href="https://github.com/zg22x/DOT/issues"><img src="https://img.shields.io/github/issues/zg22x/DOT?style=for-the-badge" alt="GitHub issues"/></a>
+  <a href="https://github.com/zg22x/DOT/releases"><img src="https://img.shields.io/github/v/release/zg22x/DOT?display_name=tag&style=for-the-badge" alt="Latest release"/></a>
+</p>
+
+<p align="center">
+  <a href="#about-dot">About</a> ·
+  <a href="#language-highlights">Features</a> ·
+  <a href="#quick-look">Quick look</a> ·
+  <a href="#documentation">Documentation</a> ·
+  <a href="#project-website">Website</a> ·
+  <a href="#contributing">Contributing</a>
+</p>
 
 ---
 
-## 📌 نبذة عن المشروع / Project Overview
+## About Dot
 
-**dot** هي لغة برمجة حديثة مصممة خصيصاً للجمع بين البساطة الفائقة والقوة الوظيفية. تخلت اللغة عن أسلوب التعقيد البرمجي لتقدم للمطورين بيئة برمجية نظيفة تركز على منطق التطبيق. يحتوي هذا المستودع على الموقع الرسمي للغة ومستندات التوثيق التفاعلية (Docs) مع أمثلة حية مدمجة تدعم مختلف أنماط التطوير (لألعاب المنصات، الواجهات البرمجية، وتطبيقات الويب)، مع مظهر بصري فاخر باللونين الأبيض والأسود ودعم كامل لكل من اللغتين العربية والإنكليزية.
+**Dot** is a general-purpose programming language project focused on approachable syntax and practical capabilities. Its ecosystem includes a language runtime, built-in modules, a native UI toolkit, and Dot Studio — a desktop coding environment.
 
-**dot** is a modern, minimalist general-purpose programming language designed to strip away syntactic clutter and restore the joy of coding. This repository houses the official language gateway, interactive documentation (Docs Setup), and realistic execution visualizations. Styled in an ultra-sleek, minimalist premium black-and-white aesthetic, it features fully integrated Arabic/English translations, a high-ratio typography system, and dynamic execution mockups.
+The language is designed to be useful across different kinds of projects:
+
+- Small scripts and command-line utilities
+- Desktop applications and graphical interfaces
+- 2D games and interactive experiments
+- Mathematical and numerical computing
+- Reusable modules and developer tools
+
+This repository contains the **Dot project website and its presentation/documentation experience**. The website introduces the language, showcases examples, and provides an entry point to its documentation and downloads. It is not the language runtime source repository.
+
+## Language Highlights
+
+### Expressive, familiar syntax
+
+Dot includes variables, functions, closures, classes, lists, tables, loops, conditionals, and exception handling.
+
+```dot
+fn greet(name) {
+    say f"Hello, {name}!"
+}
+
+let language = "Dot"
+greet(language)
+```
+
+### Built-in modules
+
+The documented standard modules include:
+
+| Module | Purpose |
+| --- | --- |
+| `math` | Mathematical functions and constants |
+| `fs` | File and directory operations |
+| `sys` | Runtime, environment, process and script information |
+| `json` | Parse, serialize, load and save JSON |
+| `time` | Time and date utilities |
+| `gc` | Garbage collector controls and statistics |
+| `ui` | Native graphical user interfaces |
+| `stats` | Statistical and numerical utilities |
+| `solve` | Numerical solving, integration and differentiation |
+| `matrix` | Matrix and vector operations |
+
+### Desktop UI and interactive projects
+
+Dot's UI module makes it possible to create native desktop interfaces using Dot code. The project examples also demonstrate interactive programs and games controlled with the keyboard.
+
+### Runtime and developer workflow
+
+The Dot documentation describes a bytecode-based execution environment, automatic memory management, a REPL, command-line execution, and debugging helpers such as `dbg`, `assert`, and `inspect`.
+
+> Features and platform support are evolving. Check the documentation and release notes for the capabilities available in your installed version.
+
+## Quick Look
+
+A small example showing variables, functions, and formatted strings:
+
+```dot
+fn rectangle_area(width, height) {
+    return width * height
+}
+
+let width = 12
+let height = 8
+let area = rectangle_area(width, height)
+
+say f"Area: {area}"
+```
+
+Run a Dot source file with the Dot command-line tool:
+
+```bash
+dot run path/to/program.dot
+```
+
+Start an interactive session:
+
+```bash
+dot repl
+```
+
+The exact installation and setup steps depend on the published build. See the project's releases and documentation before installing.
+
+## Project Website
+
+The website is the public-facing home for the Dot project. It is intended to provide:
+
+- An introduction to the language and its goals
+- A visual showcase of Dot examples and projects
+- Language documentation and API references
+- Download access for available builds
+- A bilingual experience for English and Arabic readers
+
+### Screenshots
+
+<p align="center">
+  <strong>Home</strong><br/>
+  <img src="screenshot/screenshot.png" alt="Dot website home page" width="90%"/>
+</p>
+
+<p align="center">
+  <strong>Project showcase</strong><br/>
+  <img src="screenshot/screenshot1.png" alt="Dot project showcase" width="90%"/>
+</p>
+
+<p align="center">
+  <strong>Documentation</strong><br/>
+  <img src="screenshot/screenshot2.png" alt="Dot documentation page" width="90%"/>
+</p>
+
+## Documentation
+
+Start with the language reference and module guides:
+
+- [Language Reference](docs/README.md)
+- [UI API](docs/UI.md)
+- [Math and Numerical Computing](docs/MATH.md)
+- [Tasks and Timers](docs/TASKS.md)
+- [Terminal and REPL](docs/TERMINAL.md)
+
+If a link does not match the current repository layout, browse the repository's documentation folder or the documentation section of the project website.
+
+## Technology
+
+The website is built with a modern frontend toolchain:
+
+- **React** and **TypeScript** for the application interface
+- **Vite** for development and production builds
+- **Tailwind CSS** for styling
+- **Motion** for interface animation
+- **Lucide** for icons
+
+The Dot language runtime and its native components are separate from the website's frontend stack.
+
+## Roadmap
+
+The broader Dot ecosystem is being developed incrementally. Areas of ongoing interest include:
+
+- Clearer language and standard-library documentation
+- More examples and practical learning projects
+- Better editor assistance and diagnostics
+- A package workflow for sharing reusable Dot libraries
+- A community package registry
+- Continued improvements to the native UI experience
+
+Roadmap items are goals, not promises of features already released.
+
+## Contributing
+
+Contributions, bug reports, documentation improvements, and thoughtful suggestions are welcome.
+
+1. Open an issue describing the problem or proposal.
+2. For code changes, fork the repository and create a focused branch.
+3. Keep pull requests small and explain what changed and how it was checked.
+4. Include screenshots for visible website changes when useful.
+
+Please be respectful and constructive when participating in discussions.
+
+## Feedback and Support
+
+- **Issues:** [Report a bug or request an improvement](https://github.com/zg22x/DOT/issues)
+- **Discussions:** Use the repository's available discussion space for questions and ideas.
+- **Telegram:** [@zg22x](https://t.me/zg22x)
+- **GitHub:** [@zg22x](https://github.com/zg22x)
+
+## License
+
+Check the repository for a `LICENSE` file and its terms before redistributing or reusing this project.
 
 ---
 
-## 🎯 أهداف المشروع / Purpose of the Project
-
-تم بناء وتطوير منصة وموقع لغة **dot** لتحقيق أفضل المعايير التقنية والخدمية:
-- **تحقيق التوازن البصري والوظيفي**: واجهات بنقاء هندسي بالكامل (Pixel-Perfect B&W Minimalist Design).
-- **سهولة التعلم السريع (Zero-Friction Documentation)**: مستندات تفاعلية مقسمة تدريجياً لتبسيط المفاهيم للمبتدئين ومحترفي البرمجة.
-- **تعدد أنماط التشغيل (Multi-Mode Paradigm)**: إثبات إمكانيات اللغة في ثلاثة مجالات حيوية: الألعاب (Game Mode)، الويب (Web Mode)، والتطبيقات (App Mode).
-- **العالمية ودعم ثقافة المستخدم**: هندسة تخطيط ديناميكي يدعم اتجاهات النصوص اليمينية واليسارية (RTL/LTR Layout Toggle).
-
----
-
-## 🛠️ التقنيات المستخدمة / Technologies Used
-
-- **React 19 & TypeScript**: لبناء بنية تحتية برمجية آمنة ومقاومة للأخطاء مع تفاعلية فائقة السرعة للمكونات.
-- **Tailwind CSS**: لتوفير أسلوب تصميم حديث بلون أحادي رفيع المستوى للخطوط والعمق البصري.
-- **Vite**: محرك التطوير الأسرع لبناء وتهيئة الملفات للإنتاج مع سرعة تصفح عالية.
-- **Motion (motion/react)**: لتوفير استجابات حركية سلسلة للغاية تمنح انتقال الصفحات طابع الأنظمة الاحترافية السحابية.
-- **Lucide Icons**: مكتبة أيقونات مرنة ومحدثة لتعزيز شمولية الخصائص والمفاتيح البصرية.
-
----
-
-## 💎 مزايا ميزّات اللغة والموقع / Key Features
-
-### 1. أنماط التطوير المتعددة (Integrated Development Modes)
-* **نمط الألعاب (Game Mode) 🎮**: يدعم كود كامل لبناء عالم ألعاب فيزيائي، جاذبية، حواجز تفاعلية، أعداء تلقائيين، وتجميع العملات الذهبية مع كاميرا تتبع اللاعب تلقائياً.
-* **نمط التطبيقات (App Mode) 📱**: أدوات واضحة لتنصيب واجهات برمجية، إعداد خلفيات وأزرار وعناوين تفاعلية بالكامل.
-* **نمط الويب (Web Mode) 🌐**: صياغة مباشرة لبناء هيكليات مواقع إنترنت سريعة بفقرات وعناوين ممتازة.
-
-### 2. محاكاة المحرك والعرض البصري (Engine Execution Preview)
-* يتميز الموقع بعرض حي للعبة المنصات الشهيرة **Shadow Runner** مكتوبة بلغة **dot** مباشرة، وبجانبها المحاكي الافتراضي الذي يعكس مظهر التشغيل الفوري والواجهة البصرية للغة، مما يمنح الزائرين فهماً فورياً لسهولة إنتاج الألعاب فيها.
-
-### 3. دعم ثنائي اللغة ذكي (Seamless English/Arabic Bi-Directional Engine)
-* بضغطة زر واحدة، تتحقق مزامنة بصرية كاملة لجميع واجهات وتفاصيل الموقع.
-* يتم قلب اتجاهات التصفح بالكامل (RTL <=> LTR) للتوافق مع شروط محركات البحث وقراءة النصوص العربية والإنجليزية بشكل مريح وطبيعي جداً.
-
-### 4. التنزيل والبدء الفوري (Direct Developer Actions)
-* زر مخصص لتنزيل مفسر ومترجم لغة **dot** لنظام التشغيل ويندوز (Windows) مدمج بشكل أنيق بجوار أزرار المشاريع والمستندات لتسهيل عملية البدء الفوري بكتابة الكود البرمجي للمبرمجين الجدد.
-
----
-
-## 📸 لقطات من داخل الموقع / Project Screenshots
-
-* **شاشة الرئيسية (Main )**
-  ![Dashboard Screenshot](screenshot/screenshot.png)
-
-* **صفحة المشاريع (showcase)**
-  ![Lockout Screen](screenshot/screenshot1.png)
-
-* **صفحة الـ (docs)**
-  ![Lockout Screen](screenshot/screenshot2.png)
-
----
-
-## 📈 الدروس والمهارات المكتسبة / Developer Insights
-
-- ابتكار معايير واجهات مستخدم أحادية وبسيطة (Minimalist UX Paradigm) تُظهر فخامة المنتج دون تشتيت انتباه المبرمج.
-- بناء نظام معالجة اللغات المزدوجة ومزامنة الاتجاهات الهندسية الفورية وعكس العناصر بشكل نظيف في React.
-- صياغة شيفرات برمجية تفاعلية للغة وهمية لتوضيح سهولة مفسر الأكواد الخاص بها للمستعملين والمهتمين.
-
----
-
-## 💬 تواصل مع المطور / Contact Information
-
-للمشاركة في تطوير اللغة، الاستفسار، أو دعم المشروع، يرجى التواصل مباشرة عبر قنوات المطور الرسمية:
-
-* **Telegram**: [👉 @zg22x](https://t.me/zg22x)
-* **GitHub Repository**: [👉 zg22x/DOT](https://github.com/zg22x/DOT)
+<p align="center">
+  <strong>Dot</strong><br/>
+  Built to make programming feel direct, practical, and creative.
+</p>
