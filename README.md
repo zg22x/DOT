@@ -188,7 +188,7 @@ Please be respectful and constructive when participating in discussions.
 
 - **Issues:** [Report a bug or request an improvement](https://github.com/zg22x/DOT/issues)
 - **Discussions:** Use the repository's available discussion space for questions and ideas.
-- **Telegram:** [@zg22x](https://t.me/zg22x)
+- **Email:** [zakriaazzouz02@gmail.com](mailto:zakriaazzouz02@gmail.com)
 - **GitHub:** [@zg22x](https://github.com/zg22x)
 
 ## License
